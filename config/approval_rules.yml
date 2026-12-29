@@ -1,0 +1,22 @@
+# Policy only. People, regions, and out-of-office dates live in the approver export.
+# This file is read on every routing call, so a threshold change does not need a code release.
+
+confidence_threshold: 0.85
+stock_stale_hours: 24
+reporting_stale_hours: 36
+duplicate_window_hours: 24
+
+# Specialist only when effective discount is at or below this percent
+# AND net total is strictly under specialist_max_net_total.
+specialist_max_discount_pct: 15
+specialist_max_net_total: 25000
+
+# Regional manager through this percent. Above it, the VP of Sales approves.
+# A net total at or above specialist_max_net_total also goes to the regional manager,
+# unless the discount is already above manager_max_discount_pct.
+manager_max_discount_pct: 25
+
+stock_retry:
+  attempts: 3
+  timeout_seconds: 2
+  backoff_seconds: 0.5
