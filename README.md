@@ -2,7 +2,7 @@
 
 ## Repository
 
-This project is the local working copy. Add the public GitHub URL here when it is published. This is a Full Stack Labs test.
+This project is the local working copy. Add the public GitHub URL here when it is published. This is a FullStack Labs test.
 
 ## How to Run
 
