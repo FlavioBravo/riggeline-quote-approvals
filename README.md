@@ -1,8 +1,8 @@
-# Ridgeline Quote Approvals
+# Ridgeline Quote Approvals Test for Forward Deploy Engineer Position
 
 ## Repository
 
-This project is the local working copy. Add the public GitHub URL here when it is published.
+This project is the local working copy. Add the public GitHub URL here when it is published. This is a Full Stack Labs test.
 
 ## How to Run
 
